@@ -1,0 +1,81 @@
+*{margin: 10px;}
+.padre{
+    background-color: cornflowerblue;
+    padding: 10px;
+    display: grid;
+    grid-template-areas: "titulo titulo titulo"
+                         "cont1  cont2  cont3"
+                         "pie1   pie1   pie2";
+}
+.titulo{
+    background-color: palevioletred;
+    grid-area: titulo;
+}
+.cont1{
+    background-color: yellow;
+    grid-area: cont1;
+    display: grid;
+    grid-template-areas: "a b"
+                         "c d";
+}
+.cont2{
+    background-color: greenyellow;
+    grid-area: cont2;
+    display: grid;
+    grid-template-areas: "e f g";
+}
+.cont3{
+    background-color: aqua;
+    grid-area: cont3;
+    display: grid;
+    grid-template-areas: "h h"
+                         "i j";
+}
+.pie1{
+    background-color: chocolate;
+    grid-area: pie1;
+}
+.pie2{
+    background-color: darkgreen;
+    grid-area: pie2;
+}
+.a{
+    background-color: green;
+    grid-area: a;
+}
+.b{
+    background-color: green;
+    grid-area: b;
+}
+.c{
+    background-color: green;
+    grid-area: c;
+}
+.d{
+    background-color: green;
+    grid-area: d;
+}
+.e{
+    background-color: green;
+    grid-area: e;
+}
+.f{
+    background-color: green;
+    grid-area: f;
+}
+.g{
+    background-color: green;
+    grid-area: g;
+}
+.h{
+    background-color: green;
+    grid-area: h;
+}
+.i{
+    background-color: green;
+    grid-area: i;
+}
+.j{
+    background-color: green;
+    grid-area: j;
+}
